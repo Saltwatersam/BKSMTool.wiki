@@ -7,5 +7,4 @@ This wiki provides detailed documentation on how to use the application, includi
 - [File Management](./File-Management)
 - [Audio Player](./Audio-Player)
 - [Command Line Interface](./Command-Line-Interface)
-- [Settings and Customization](./Settings-and-Customization)
 - [Troubleshooting](./Troubleshooting)
