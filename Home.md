@@ -1,4 +1,4 @@
-# Welcome to the Application Wiki
+# Welcome to the BKSMTool Wiki
 
 This wiki provides detailed documentation on how to use the application, including instructions for managing files, using the audio player, and customizing various settings.
 
