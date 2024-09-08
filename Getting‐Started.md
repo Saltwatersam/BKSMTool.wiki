@@ -15,4 +15,4 @@ Once installed, you can launch the application from your desktop or start menu. 
 ## Key Features
 - Open, save *.bnk files using customized file dialogs.
 - Play, pause, and stop audio files with a responsive audio player.
-- Access advanced settings and manage .bnk file contents with filters.
+- Access advanced settings and manage *.bnk file contents with filters.
