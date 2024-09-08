@@ -18,7 +18,7 @@ BKSMTool.exe help
 BKSMTool.exe extractall --path="C:\path\to\file.bnk"
 BKSMTool.exe extractall --path="C:\path\to\file.bnk" --output="C:\output\directory"
 BKSMTool.exe extractall --path "C:\path\to\file.bnk" --output "C:\output\directory" --extension ".mp3" --name "ExtractedFilesFromBnk"
-BKSMTool.exe extractall --p="C:\path\to\file.bnk" --o="C:\output\directory" --e=".mp3" --n="event" -i="C:\path\to\file.txt"
+BKSMTool.exe extractall -p="C:\path\to\file.bnk" -o="C:\output\directory" -e=".mp3" -n="event" -i="C:\path\to\file.txt"
 BKSMTool.exe version
 BKSMTool.exe help
 ```
